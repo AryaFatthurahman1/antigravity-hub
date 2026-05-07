@@ -70,8 +70,8 @@ export default function App() {
             Universal Tech Stack
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {techStack.map((tech, i) => (
-              <div key={i} className="glass p-8 rounded-3xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-2 group cursor-pointer border border-white/5 hover:border-cyan-400/50">
+            {techStack.map((tech) => (
+              <div key={tech.name} className="glass p-8 rounded-3xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-2 group cursor-pointer border border-white/5 hover:border-cyan-400/50">
                 <div className={`${tech.color} mb-6 transform group-hover:scale-110 transition-transform duration-300`}>
                   {tech.icon}
                 </div>
@@ -96,8 +96,8 @@ export default function App() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {prompts.map((prompt, i) => (
-              <div key={i} className="glass p-6 rounded-2xl flex items-center justify-between group cursor-pointer hover:bg-white/10 transition-all">
+            {prompts.map((prompt) => (
+              <div key={prompt.title} className="glass p-6 rounded-2xl flex items-center justify-between group cursor-pointer hover:bg-white/10 transition-all">
                 <div>
                   <span className="text-xs font-mono text-purple-400 bg-purple-400/10 px-3 py-1 rounded-full mb-3 inline-block">
                     {prompt.tag}
